@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 2 | Tier 1 | 11.9h | 2 |
+| Week 2 | Tier 1 | 9.33h | 2 |
 
 ## Contents
 
@@ -21,7 +21,7 @@
 
 ### 2026-10-17: After I stopped recording the timelapse, I spent about an hour working on fixing small things with the track, especially the plinko board. This is what the plinko looks like finally:
 
-**6.9h**
+**6h** _(6.9h logged, adjusted by a reviewer)_
 
 After I stopped recording the timelapse, I spent about an hour working on fixing small things with the track, especially the plinko board. This is what the plinko looks like finally:
 
@@ -39,7 +39,7 @@ Other than that, this is the final product (for now, I'm planning on adding a se
 
 ### 2026-10-18: I added a second track to my marble track! This one loops around, goes down stairs, and ends at the plinko from the first track. Here is the final result:
 
-**5h**
+**3.33h** _(5h logged, adjusted by a reviewer)_
 
 I added a second track to my marble track! This one loops around, goes down stairs, and ends at the plinko from the first track. Here is the final result:
 
