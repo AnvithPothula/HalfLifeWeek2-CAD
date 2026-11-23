@@ -6,7 +6,7 @@
 > [!NOTE]
 > This devlog is mirrored from [Half Life](https://halflife.hackclub.com) ([open the project](https://halflife.hackclub.com/projects/cmv5bd4a70hsv01n0c8k7xvux)). Editing it here will not change the platform's copy, and the next sync overwrites this file.
 
-> A custom 3D-printed marble race, designed from scratch! You'll learn how to design your own course and make cool tracks.
+> A custom 3D-printed marble race, designed from scratch! It has a funnel, staircase, and a plinko board!
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
