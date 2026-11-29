@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 2 | Tier 1 | 12.33h | 3 |
+| Week 2 | Tier 1 | 12.83h | 3 |
 
 ## Contents
 
@@ -68,7 +68,7 @@ After everything, I made some minor tweaks to things like the funnel, stairs, an
 
 ### 2026-11-24: I was going to print my marble run, but when I put it into the software I saw that the supports were interfering with the track (for example there were supports coming from the plinko track):
 
-**3h**
+**3.5h**
 
 I was going to print my marble run, but when I put it into the software I saw that the supports were interfering with the track (for example there were supports coming from the plinko track):
 
@@ -84,4 +84,10 @@ Now, it won't fail during printing and I can actually take off the supports afte
 
 ![image](https://halflife.hackclub-assets.com/sessions/7ME5CuFiz5X4u2KxuO278yO001rQ8Db2/c6a8f29af623caccfa952f09a651ac97602d8bd3182f5b7bdf3ff603548a6980.png)
 
-I did everything I needed to do in the software and started the print.
+I did everything I needed to do in the software and started the print. This was the result:
+
+![IMG_8686](https://halflife.hackclub-assets.com/sessions/7ME5CuFiz5X4u2KxuO278yO001rQ8Db2/a55456e8851de250adb6e2cf7141205e182bd9519036d2351fe73bd20a1779f3.jpg)
+
+![IMG_8687](https://halflife.hackclub-assets.com/sessions/7ME5CuFiz5X4u2KxuO278yO001rQ8Db2/7d61cbfac1fa0a6f507dfbdd3f088f5c7b7dfb0e1f4428dedad4d42c6feae739.jpg)
+
+Since the design was black, I printed the ball red so I would be able to see it.
