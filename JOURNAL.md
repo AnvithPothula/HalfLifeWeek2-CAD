@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 2 | Tier 1 | 12.83h | 3 |
+| Week 2 | Tier 1 | 15.9h | 3 |
 
 ## Contents
 
@@ -22,7 +22,7 @@
 
 ### 2026-10-17: After I stopped recording the timelapse, I spent about an hour working on fixing small things with the track, especially the plinko board. This is what the plinko looks like finally:
 
-**6h** _(6.9h logged, adjusted by a reviewer)_
+**6.9h**
 
 After I stopped recording the timelapse, I spent about an hour working on fixing small things with the track, especially the plinko board. This is what the plinko looks like finally:
 
@@ -40,7 +40,7 @@ Other than that, this is the final product (for now, I'm planning on adding a se
 
 ### 2026-10-18: I added a second track to my marble track! This one loops around, goes down stairs, and ends at the plinko from the first track. Here is the final result:
 
-**3.33h** _(5h logged, adjusted by a reviewer)_
+**5h**
 
 I added a second track to my marble track! This one loops around, goes down stairs, and ends at the plinko from the first track. Here is the final result:
 
@@ -68,7 +68,7 @@ After everything, I made some minor tweaks to things like the funnel, stairs, an
 
 ### 2026-11-24: I was going to print my marble run, but when I put it into the software I saw that the supports were interfering with the track (for example there were supports coming from the plinko track):
 
-**3.5h**
+**4h**
 
 I was going to print my marble run, but when I put it into the software I saw that the supports were interfering with the track (for example there were supports coming from the plinko track):
 
