@@ -7,9 +7,15 @@ I designed a 3D-printed marble race course in Onshape following the Hack Club Ha
 
 To add my own twist and go beyond a single basic path, I designed two separate tracks that run in opposite directions and merge at the end. I also wanted to include every custom obstacle from the guide, so my course features a funnel, a staircase, a plinko board, and a catch box at the bottom.
 
-**Here is the final result:**
+**Here is the final result (without supports):**
 ![Final result](./Pictures/Final%20Result.png)
 ![Final result 2](./Pictures/Final%20Result%202.png)
+
+**After adding supports:**
+![Final result with supports](./Pictures/Final%20with%20supports.png)
+
+**Printed result:**
+![Printed result](./Pictures/Printed%20result.jpg)
 
 **How the course works:**
 - **Track 1:** Curves around one side of the base and drops the marble into a funnel, where it spirals down and exits onto the plinko board.
